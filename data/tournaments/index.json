@@ -1,4 +1,1 @@
-{
-  "schemaVersion": 1,
-  "tournaments": []
-}
+{"schemaVersion":1,"tournaments":[{"id":"dfd3df49-fe32-427b-add2-44c417560269","revision":"86e459dc-7fb0-4f31-9be2-c56307bb1573","revisionNumber":1,"displayName":"Geeky Villain VGC Cup 2027 - Season 2","gameType":"VGC","eventType":"PREMIER","phase":"SETUP","updatedAt":"2026-12-13T20:38:06.318Z"}]}
